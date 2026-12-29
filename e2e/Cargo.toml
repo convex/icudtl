@@ -8,4 +8,4 @@ publish = false
 icudtl = { path = ".." }
 # Must be a release built with the same ICU major as the data (77), i.e. one
 # whose `v8::icu` exposes `set_common_data_77`.
-v8 = "=149.4.0"
+v8 = "=158.1.0"
